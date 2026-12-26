@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nintendo 64 games · retrocast</title>
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="../"><img src="../favicon.svg" alt="">retrocast</a>
+  <nav><a href="../">Home</a><a class="on" href="../#systems">Systems</a><a href="../#download">Download</a><a href="https://github.com/retrocast/retrocast#readme">Docs</a><a href="https://github.com/retrocast/retrocast">GitHub ↗</a><button class="nav-theme" data-theme-toggle>Light / dark theme</button></nav>
+  <span class="sp"></span>
+  <div class="dl" id="dl-top"></div>
+  <button class="theme" id="theme" data-theme-toggle title="Light / dark">☾</button>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+</header>
+
+<section style="padding-top:34px">
+  <div class="page-head">
+    <div><a class="vers" href="../#systems">← Systems</a><h1>Nintendo 64</h1><div class="sub" style="margin:4px 0 0">VR4300 · RSP and RDP · 2x and 4x resolution · tested 2026-12-24 · 520 games, 5 not yet</div></div>
+    <span class="sp"></span>
+    <div class="stats"><div class="stat"><b style="color:var(--ok)">512</b><small>boot</small></div><div class="stat"><b style="color:var(--warn)">3</b><small>partial</small></div><div class="stat"><b>5</b><small>not yet</small></div></div>
+  </div>
+  <div class="show"><button class="prev" aria-label="Previous">‹</button><div class="strip" tabindex="0"><figure><img src="../img/n64/banjo-kazooie-326b3d.webp" alt=""><figcaption>Banjo-Kazooie</figcaption></figure><figure><img src="../img/n64/goldeneye-007-f6253a.webp" alt=""><figcaption>GoldenEye 007</figcaption></figure><figure><img src="../img/n64/kirby-64-the-crystal-shards-10cf58.webp" alt=""><figcaption>Kirby 64 - The Crystal Shards</figcaption></figure><figure><img src="../img/n64/legend-of-zelda-the-majora-s-mask-0d44b8.webp" alt=""><figcaption>Legend of Zelda, The - Majora&#x27;s Mask</figcaption></figure><figure><img src="../img/n64/legend-of-zelda-the-ocarina-of-time-3a9d40.webp" alt=""><figcaption>Legend of Zelda, The - Ocarina of Time</figcaption></figure><figure><img src="../img/n64/mario-kart-64-f338fc.webp" alt=""><figcaption>Mario Kart 64</figcaption></figure><figure><img src="../img/n64/paper-mario-a23e31.webp" alt=""><figcaption>Paper Mario</figcaption></figure><figure><img src="../img/n64/star-fox-64-71acb0.webp" alt=""><figcaption>Star Fox 64</figcaption></figure><figure><img src="../img/n64/super-mario-64-5d6238.webp" alt=""><figcaption>Super Mario 64</figcaption></figure><figure><img src="../img/n64/super-smash-bros-ffc5ed.webp" alt=""><figcaption>Super Smash Bros.</figcaption></figure></div><button class="next" aria-label="Next">›</button></div><div class="tools"><div class="search"><input id="q" placeholder="Search 520 Nintendo 64 games…" aria-label="Search"></div><button class="chip on" data-f="all">All</button><button class="chip" data-f="ok">Boots</button><button class="chip" data-f="partial">Partial</button><button class="chip" data-f="no">Not yet</button></div><div class="az" id="az"></div><div id="out"></div>
+  <details class="how"><summary>How games are tested</summary>
+  <p>Each game runs on its own in the built-in emulator, with Start pressed (the Game Boy as SameBoy does: 40 seconds left alone, then 120 seconds of Start and A; the NES for the same 40 and 120 seconds, the second with Start and scripted buttons); its last frame is kept as the picture. <b>Boots</b>: it shows a picture and the CPU never stopped. <b>Partial</b>: it runs, but the screen stays blank (it may need a longer intro, a button, or hardware we lack). <b>Not yet</b>: it fails to load, or the CPU halts. This is an automatic start-up test, not a play-through, and it is not the recompiler's cycle-by-cycle check (that one is run on chosen games). A game's versions are its regions, revisions and clones; the failing ones are marked in its list.</p>
+  <p><b>Match</b>: where a reference emulator was run on the same games, the share of the picture that agrees with it. <b>Perfect, playable, issues, broken</b>: what players reported after playing; the list shows them once they are checked.</p>
+  <p><a class="vers" href="https://github.com/retrocast/retrocast/issues/new?template=game-report.yml">Report how a game plays ↗</a></p></details>
+</section>
+
+<footer><p>retrocast · GPL-3.0 · No commercial games are included or linked: use your own legally dumped games. · Built from the repository by GitHub Actions.</p>
+<p>Game names, title screens and trademarks belong to their owners; the small title screens only show which games the program runs.</p></footer>
+<script>window.SITE={"builds": [{"os": "win", "arch": "X64", "file": "retrocast-v1.0.0-windows-x64.zip", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-windows-x64.zip"}, {"os": "win", "arch": "ARM64", "file": "retrocast-v1.0.0-windows-arm64.zip", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-windows-arm64.zip"}, {"os": "linux", "arch": "X64", "file": "retrocast-v1.0.0-linux-x64.tar.gz", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-linux-x64.tar.gz"}, {"os": "linux", "arch": "ARM64", "file": "retrocast-v1.0.0-linux-arm64.tar.gz", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-linux-arm64.tar.gz"}, {"os": "mac", "arch": "Apple Silicon", "file": "retrocast-v1.0.0-macos-arm64.tar.gz", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-macos-arm64.tar.gz"}, {"os": "mac", "arch": "Intel", "file": "retrocast-v1.0.0-macos-x64.tar.gz", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-macos-x64.tar.gz"}], "tag": "v1.0.0", "releases": "https://github.com/retrocast/retrocast/releases", "next": "v1.1.0-rc.2", "id": "n64", "games": 520};</script>
+<script src="../app.js"></script>
+</body>
+</html>

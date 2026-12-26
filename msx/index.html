@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MSX games · retrocast</title>
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="../"><img src="../favicon.svg" alt="">retrocast</a>
+  <nav><a href="../">Home</a><a class="on" href="../#systems">Systems</a><a href="../#download">Download</a><a href="https://github.com/retrocast/retrocast#readme">Docs</a><a href="https://github.com/retrocast/retrocast">GitHub ↗</a><button class="nav-theme" data-theme-toggle>Light / dark theme</button></nav>
+  <span class="sp"></span>
+  <div class="dl" id="dl-top"></div>
+  <button class="theme" id="theme" data-theme-toggle title="Light / dark">☾</button>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+</header>
+
+<section style="padding-top:34px">
+  <div class="page-head">
+    <div><a class="vers" href="../#systems">← Systems</a><h1>MSX</h1><div class="sub" style="margin:4px 0 0">Z80 · TMS9918A · AY-3-8910 and SCC · tested 2026-12-18 · 575 games, 0 not yet</div></div>
+    <span class="sp"></span>
+    <div class="stats"><div class="stat"><b style="color:var(--ok)">502</b><small>boot</small></div><div class="stat"><b style="color:var(--warn)">73</b><small>partial</small></div><div class="stat"><b>0</b><small>not yet</small></div></div>
+  </div>
+  <div class="show"><button class="prev" aria-label="Previous">‹</button><div class="strip" tabindex="0"><figure><img src="../img/msx/antarctic-adventure-36490d.webp" alt=""><figcaption>Antarctic Adventure</figcaption></figure><figure><img src="../img/msx/gradius-a2bdd0.webp" alt=""><figcaption>Gradius</figcaption></figure><figure><img src="../img/msx/hyper-olympic-1-194c79.webp" alt=""><figcaption>Hyper Olympic 1</figcaption></figure><figure><img src="../img/msx/king-s-valley-fc4fec.webp" alt=""><figcaption>King&#x27;s Valley</figcaption></figure><figure><img src="../img/msx/knightmare-majou-densetsu-074c0d.webp" alt=""><figcaption>Knightmare - Majou Densetsu</figcaption></figure><figure><img src="../img/msx/knightmare-ii-the-maze-of-galious-372127.webp" alt=""><figcaption>Knightmare II - The Maze of Galious</figcaption></figure><figure><img src="../img/msx/nemesis-2-5293b2.webp" alt=""><figcaption>Nemesis 2</figcaption></figure><figure><img src="../img/msx/penguin-adventure-7bb925.webp" alt=""><figcaption>Penguin Adventure</figcaption></figure><figure><img src="../img/msx/road-fighter-5c6163.webp" alt=""><figcaption>Road Fighter</figcaption></figure><figure><img src="../img/msx/yie-ar-kung-fu-2c153c.webp" alt=""><figcaption>Yie Ar Kung-Fu</figcaption></figure></div><button class="next" aria-label="Next">›</button></div><div class="tools"><div class="search"><input id="q" placeholder="Search 575 MSX games…" aria-label="Search"></div><button class="chip on" data-f="all">All</button><button class="chip" data-f="ok">Boots</button><button class="chip" data-f="partial">Partial</button><button class="chip" data-f="no">Not yet</button></div><div class="az" id="az"></div><div id="out"></div>
+  <details class="how"><summary>How games are tested</summary>
+  <p>Each game runs on its own in the built-in emulator, with Start pressed (the Game Boy as SameBoy does: 40 seconds left alone, then 120 seconds of Start and A; the NES for the same 40 and 120 seconds, the second with Start and scripted buttons); its last frame is kept as the picture. <b>Boots</b>: it shows a picture and the CPU never stopped. <b>Partial</b>: it runs, but the screen stays blank (it may need a longer intro, a button, or hardware we lack). <b>Not yet</b>: it fails to load, or the CPU halts. This is an automatic start-up test, not a play-through, and it is not the recompiler's cycle-by-cycle check (that one is run on chosen games). A game's versions are its regions, revisions and clones; the failing ones are marked in its list.</p>
+  <p><b>Match</b>: where a reference emulator was run on the same games, the share of the picture that agrees with it. <b>Perfect, playable, issues, broken</b>: what players reported after playing; the list shows them once they are checked.</p>
+  <p><a class="vers" href="https://github.com/retrocast/retrocast/issues/new?template=game-report.yml">Report how a game plays ↗</a></p></details>
+</section>
+
+<footer><p>retrocast · GPL-3.0 · No commercial games are included or linked: use your own legally dumped games. · Built from the repository by GitHub Actions.</p>
+<p>Game names, title screens and trademarks belong to their owners; the small title screens only show which games the program runs.</p></footer>
+<script>window.SITE={"builds": [{"os": "win", "arch": "X64", "file": "retrocast-v1.0.0-windows-x64.zip", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-windows-x64.zip"}, {"os": "win", "arch": "ARM64", "file": "retrocast-v1.0.0-windows-arm64.zip", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-windows-arm64.zip"}, {"os": "linux", "arch": "X64", "file": "retrocast-v1.0.0-linux-x64.tar.gz", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-linux-x64.tar.gz"}, {"os": "linux", "arch": "ARM64", "file": "retrocast-v1.0.0-linux-arm64.tar.gz", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-linux-arm64.tar.gz"}, {"os": "mac", "arch": "Apple Silicon", "file": "retrocast-v1.0.0-macos-arm64.tar.gz", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-macos-arm64.tar.gz"}, {"os": "mac", "arch": "Intel", "file": "retrocast-v1.0.0-macos-x64.tar.gz", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-macos-x64.tar.gz"}], "tag": "v1.0.0", "releases": "https://github.com/retrocast/retrocast/releases", "next": "v1.1.0-rc.2", "id": "msx", "games": 575};</script>
+<script src="../app.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>retrocast: retro games recompiled to native code</title>
+<meta name="description" content="retrocast turns NES, Game Boy, Genesis, Master System, Atari 2600, 5200 and 7800, PC Engine and SuperGrafx, SG-1000, ColecoVision, MSX, Super Nintendo, Nintendo 64, Neo Geo and Capcom arcade games into native programs, checked against a built-in emulator.">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="./"><img src="favicon.svg" alt="">retrocast</a>
+  <nav><a class="on" href="./">Home</a><a href="#systems">Systems</a><a href="play/">Play online</a><a href="#download">Download</a><a href="https://github.com/retrocast/retrocast#readme">Docs</a><a href="https://github.com/retrocast/retrocast">GitHub ↗</a><button class="nav-theme" data-theme-toggle>Light / dark theme</button></nav>
+  <span class="sp"></span>
+  <div class="dl" id="dl-top"></div>
+  <button class="theme" id="theme" data-theme-toggle title="Light / dark">☾</button>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+</header>
+
+<div class="hero">
+  <div class="wallclip"><div class="wall"><div class="row"></div><div class="row"></div><div class="row"></div></div></div>
+  <h1>Retro games, <span class="grad">recompiled</span> to native code</h1>
+  <p class="lead">retrocast turns a game's machine code into C and builds it into a native program for your PC: NES, Game Boy, Genesis, Master System, Atari 2600, 5200 and 7800, PC Engine and SuperGrafx, SG-1000, ColecoVision, MSX, Super Nintendo, Nintendo 64, Neo Geo and Capcom's CPS-1 and CPS-2 arcade boards. A recompiled game can run cycle by cycle in lockstep with a built-in emulator, so any difference from the original is caught.</p>
+  <div class="cta">
+    <div class="dl" id="dl-hero"></div>
+    <a class="btn ghost" href="play/">Play in your browser</a>
+    <a class="btn ghost" href="#systems">Browse supported games →</a>
+  </div>
+  <small>Other systems in the ▾ menu · Free and open source (GPL-3.0) · Bring your own games</small>
+  <div class="badges"><span>17 systems</span><span>13,092 games start-tested</span><span>recompilers checked cycle by cycle against an interpreter</span></div>
+</div>
+
+<section class="reveal">
+  <h2>How it works</h2><p class="sub">From a game you own to a program that runs it natively.</p>
+  <div class="steps">
+    <div class="step"><span class="n">1 · PLAY</span><b>Play in the built-in emulator</b><p>Drop any supported game on <code>retrocast</code>: the system is read from the file. Save states, gamepads, up to four players.</p></div>
+    <div class="step"><span class="n">2 · RECOMPILE</span><b>Turn it into C</b><p>The kit recompiles the game's code to C and builds a native program, with only CMake and a C compiler installed.</p></div>
+    <div class="step"><span class="n">3 · VERIFY</span><b>Checked, cycle by cycle</b><p>The recompiled game runs in lockstep with the emulator: any difference is caught, so it plays exactly like the original.</p></div>
+  </div>
+</section>
+
+<section class="reveal" id="systems">
+  <h2>Systems</h2><p class="sub">Each system has its own page: every game tested, with its title screen and status.</p>
+  <div class="systems">
+    <a class="sys" href="nes/"><div class="pic"><img src="img/nes/battletoads-8500a3.webp" alt=""></div><div class="body"><h3>NES / Famicom</h3><div class="cpu">6502 · 70+ mappers · Disk System</div><div class="bar"><i data-w="91.1"></i></div><div class="num"><span>1999 of 2195 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="gb/"><div class="pic"><img src="img/gb/donkey-kong-9470bc.webp" alt=""></div><div class="body"><h3>Game Boy / Color</h3><div class="cpu">SM83 · MBC1-5 · clock</div><div class="bar"><i data-w="92.9"></i></div><div class="num"><span>2591 of 2789 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="genesis/"><div class="pic"><img src="img/genesis/castlevania-bloodlines-d56797.webp" alt=""></div><div class="body"><h3>Genesis / Mega Drive</h3><div class="cpu">68000 + Z80 · YM2612</div><div class="bar"><i data-w="98.0"></i></div><div class="num"><span>1289 of 1315 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="mastersystem/"><div class="pic"><img src="img/mastersystem/alex-kidd-in-miracle-world-78414b.webp" alt=""></div><div class="body"><h3>Master System</h3><div class="cpu">Z80 · Sega and Codemasters mappers</div><div class="bar"><i data-w="97.2"></i></div><div class="num"><span>484 of 498 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="gamegear/"><div class="pic"><img src="img/gamegear/columns-cf723c.webp" alt=""></div><div class="body"><h3>Game Gear</h3><div class="cpu">Z80 · the Master System&#x27;s, 4096 colours</div><div class="bar"><i data-w="96.7"></i></div><div class="num"><span>411 of 425 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="atari2600/"><div class="pic"><img src="img/atari2600/adventure-db56e2.webp" alt=""></div><div class="body"><h3>Atari 2600</h3><div class="cpu">6507 · bankswitching</div><div class="bar"><i data-w="98.5"></i></div><div class="num"><span>653 of 663 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="cps1/"><div class="pic"><img src="img/cps1/cadillacs-and-dinosaurs-d524f6.webp" alt=""></div><div class="body"><h3>Capcom Play System I</h3><div class="cpu">Arcade · 68000 + Z80 · YM2151, OKI and Q-Sound</div><div class="bar"><i data-w="91.8"></i></div><div class="num"><span>214 of 233 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="cps2/"><div class="pic"><img src="img/cps2/19xx-the-war-against-destiny-3e267e.webp" alt=""></div><div class="body"><h3>Capcom Play System II</h3><div class="cpu">Arcade · 68000 + Z80 · QSound</div><div class="bar"><i data-w="99.7"></i></div><div class="num"><span>323 of 324 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="neogeo/"><div class="pic"><img src="img/neogeo/blazing-star-4e75c5.webp" alt=""></div><div class="body"><h3>Neo Geo MVS / AES</h3><div class="cpu">Arcade and home · 68000 + Z80 · YM2610</div><div class="bar"><i data-w="98.6"></i></div><div class="num"><span>278 of 282 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="pce/"><div class="pic"><img src="img/pce/air-zonk-b2de8f.webp" alt=""></div><div class="body"><h3>PC Engine / TurboGrafx-16</h3><div class="cpu">HuC6280 · HuCards and SuperGrafx · six-channel PSG</div><div class="bar"><i data-w="99.7"></i></div><div class="num"><span>383 of 384 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="atari7800/"><div class="pic"><img src="img/atari7800/alien-brigade-f84b80.webp" alt=""></div><div class="body"><h3>Atari 7800</h3><div class="cpu">6502 · MARIA · POKEY</div><div class="bar"><i data-w="94.6"></i></div><div class="num"><span>140 of 148 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="atari5200/"><div class="pic"><img src="img/atari5200/ballblazer-0f80b8.webp" alt=""></div><div class="body"><h3>Atari 5200</h3><div class="cpu">6502 · ANTIC and GTIA · POKEY</div><div class="bar"><i data-w="98.1"></i></div><div class="num"><span>105 of 107 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="sg1000/"><div class="pic"><img src="img/sg1000/bomb-jack-6471d0.webp" alt=""></div><div class="body"><h3>SG-1000 / SC-3000</h3><div class="cpu">Z80 · TMS9918A · SN76489</div><div class="bar"><i data-w="95.0"></i></div><div class="num"><span>95 of 100 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="colecovision/"><div class="pic"><img src="img/colecovision/burgertime-b45697.webp" alt=""></div><div class="body"><h3>ColecoVision</h3><div class="cpu">Z80 · the SG-1000&#x27;s chips · keypads</div><div class="bar"><i data-w="91.8"></i></div><div class="num"><span>157 of 171 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="msx/"><div class="pic"><img src="img/msx/antarctic-adventure-36490d.webp" alt=""></div><div class="body"><h3>MSX</h3><div class="cpu">Z80 · TMS9918A · AY-3-8910 and SCC</div><div class="bar"><i data-w="87.3"></i></div><div class="num"><span>502 of 575 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="snes/"><div class="pic"><img src="img/snes/actraiser-ce34a7.webp" alt=""></div><div class="body"><h3>SNES / Super Famicom</h3><div class="cpu">65816 · SPC700 and S-DSP · DSP-1</div><div class="bar"><i data-w="95.0"></i></div><div class="num"><span>2244 of 2363 play</span><span>View games →</span></div></div></a>
+    <a class="sys" href="n64/"><div class="pic"><img src="img/n64/banjo-kazooie-326b3d.webp" alt=""></div><div class="body"><h3>Nintendo 64</h3><div class="cpu">VR4300 · RSP and RDP · 2x and 4x resolution</div><div class="bar"><i data-w="98.5"></i></div><div class="num"><span>512 of 520 play</span><span>View games →</span></div></div></a>
+    <a class="sys soon" href="https://github.com/retrocast/retrocast/issues/76"><div class="pic">+</div><div class="body"><h3>More systems</h3><div class="cpu">On the roadmap</div></div></a>
+  </div>
+</section>
+
+<section class="reveal" id="download">
+  <h2>Download</h2><p class="sub">v1.0.0 · retrocast, which plays every system (and runs headless for scripts), a recompiler per system, and the kit to recompile your own games. To try what comes next: <a href="https://github.com/retrocast/retrocast/releases/tag/v1.1.0-rc.2">v1.1.0-rc.2</a>, a test version.</p>
+  <div class="steps" id="dl-cards"></div>
+</section>
+
+<footer><p>retrocast · GPL-3.0 · No commercial games are included or linked: use your own legally dumped games. · Built from the repository by GitHub Actions.</p>
+<p>Game names, title screens and trademarks belong to their owners; the small title screens only show which games the program runs.</p></footer>
+<script>window.SITE={"builds": [{"os": "win", "arch": "X64", "file": "retrocast-v1.0.0-windows-x64.zip", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-windows-x64.zip"}, {"os": "win", "arch": "ARM64", "file": "retrocast-v1.0.0-windows-arm64.zip", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-windows-arm64.zip"}, {"os": "linux", "arch": "X64", "file": "retrocast-v1.0.0-linux-x64.tar.gz", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-linux-x64.tar.gz"}, {"os": "linux", "arch": "ARM64", "file": "retrocast-v1.0.0-linux-arm64.tar.gz", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-linux-arm64.tar.gz"}, {"os": "mac", "arch": "Apple Silicon", "file": "retrocast-v1.0.0-macos-arm64.tar.gz", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-macos-arm64.tar.gz"}, {"os": "mac", "arch": "Intel", "file": "retrocast-v1.0.0-macos-x64.tar.gz", "url": "https://github.com/retrocast/retrocast/releases/download/v1.0.0/retrocast-v1.0.0-macos-x64.tar.gz"}], "tag": "v1.0.0", "releases": "https://github.com/retrocast/retrocast/releases", "next": "v1.1.0-rc.2", "wall": ["img/nes/battletoads-8500a3.webp", "img/nes/castlevania-iii-dracula-s-curse-a82c71.webp", "img/nes/final-fantasy-iii-ed6223.webp", "img/nes/kirby-s-adventure-e64706.webp", "img/gb/donkey-kong-9470bc.webp", "img/gb/legend-of-zelda-the-oracle-of-seasons-b92d97.webp", "img/gb/metroid-ii-return-of-samus-0f1a9d.webp", "img/gb/pokemon-crystal-version-9cfa26.webp", "img/genesis/castlevania-bloodlines-d56797.webp", "img/genesis/contra-hard-corps-51d5b7.webp", "img/genesis/earthworm-jim-84f77b.webp", "img/genesis/ecco-the-dolphin-a5074e.webp", "img/mastersystem/alex-kidd-in-miracle-world-78414b.webp", "img/mastersystem/castle-of-illusion-starring-mickey-mouse-29d2d7.webp", "img/mastersystem/columns-cf723c.webp", "img/mastersystem/phantasy-star-de7a48.webp", "img/gamegear/columns-cf723c.webp", "img/gamegear/defenders-of-oasis-49f982.webp", "img/gamegear/gg-aleste-dba10a.webp", "img/gamegear/mortal-kombat-a3b694.webp", "img/atari2600/adventure-db56e2.webp", "img/atari2600/asteroids-f3fc83.webp", "img/atari2600/demon-attack-06d532.webp", "img/atari2600/enduro-9044e5.webp", "img/cps1/cadillacs-and-dinosaurs-d524f6.webp", "img/cps1/captain-commando-559198.webp", "img/cps1/final-fight-feebdf.webp", "img/cps1/ghouls-n-ghosts-a2ff7b.webp", "img/cps2/19xx-the-war-against-destiny-3e267e.webp", "img/cps2/alien-vs-predator-3d9026.webp", "img/cps2/armored-warriors-19d877.webp", "img/cps2/battle-circuit-f80910.webp", "img/neogeo/blazing-star-4e75c5.webp", "img/neogeo/garou-mark-of-the-wolves-cd3679.webp", "img/neogeo/metal-slug-super-vehicle-001-a8f1f7.webp", "img/neogeo/metal-slug-3-a1ab28.webp", "img/pce/air-zonk-b2de8f.webp", "img/pce/blazing-lazers-601a08.webp", "img/pce/bomberman-93-8e2cd2.webp", "img/pce/bonk-s-adventure-98a41f.webp", "img/atari7800/alien-brigade-f84b80.webp", "img/atari7800/bentley-bear-s-crystal-quest-166b06.webp", "img/atari7800/commando-4eb627.webp", "img/atari7800/dragon-s-descent-f0bb86.webp", "img/atari5200/ballblazer-0f80b8.webp", "img/atari5200/centipede-f9bc20.webp", "img/atari5200/defender-35f266.webp", "img/atari5200/montezuma-s-revenge-featuring-panama-joe-8f7850.webp", "img/sg1000/bomb-jack-6471d0.webp", "img/sg1000/choplifter-91fee0.webp", "img/sg1000/congo-bongo-51ab58.webp", "img/sg1000/elevator-action-dd995c.webp", "img/colecovision/burgertime-b45697.webp", "img/colecovision/cosmic-avenger-a48ccb.webp", "img/colecovision/donkey-kong-9470bc.webp", "img/colecovision/frogger-b070b9.webp", "img/msx/antarctic-adventure-36490d.webp", "img/msx/gradius-a2bdd0.webp", "img/msx/hyper-olympic-1-194c79.webp", "img/msx/king-s-valley-fc4fec.webp", "img/snes/actraiser-ce34a7.webp", "img/snes/chrono-trigger-575731.webp", "img/snes/donkey-kong-country-ecee65.webp", "img/snes/donkey-kong-country-2-diddy-s-kong-quest-fffc48.webp", "img/n64/banjo-kazooie-326b3d.webp", "img/n64/goldeneye-007-f6253a.webp", "img/n64/kirby-64-the-crystal-shards-10cf58.webp", "img/n64/legend-of-zelda-the-majora-s-mask-0d44b8.webp"]};</script>
+<script src="app.js"></script>
+</body>
+</html>
